@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sukara Brand Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;600;700;800&family=Questrial&family=Playfair+Display:ital,wght@1,500;1,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday brand guide for a small dessert kitchen: playful, sweet, tidy
+   IDEA the pink sticker on a Sukara kraft tray: the sheet behaves like the box label
+   PICTURE a top-down kraft tray of the 24-piece Signature Mix, row by flavour
+   COLOUR Sukara pink ground, cocoa ink, burgundy accent, pistachio + kraft supports
+   TYPE League Spartan (wordmark feel) + Questrial text + Playfair italic for prices
+   LAYOUT laptop: logo + intro left, tray right on pink band; phone: logo, tray, text */
+:root{color-scheme:light dark;
+--bg:light-dark(#FFF8FB,#2A0C15);
+--ink:light-dark(#3B2418,#FBE6EF);
+--soft:light-dark(#6E5446,#D9B7C4);
+--card:light-dark(#FFFFFF,#3A1320);
+--line:light-dark(#F0D3E0,#5A2234);
+--pink:#FFD3F6;--blush:#F5CBE0;--cocoa:#5C3926;--burg:#7D253C;--wine:#5E1528;--pist:#A9BD5A;--kraft:#C08A55;--cream:#FFF8F4}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Questrial,"Century Gothic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"League Spartan","Century Gothic",sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:8px}
+h3{font-size:20px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);font-size:17px;margin-bottom:28px}
+.hero{background:var(--pink);color:#3B2418}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.logo{font-family:"League Spartan",sans-serif;font-weight:700;color:var(--cocoa);letter-spacing:-.03em;line-height:1;display:inline-block}
+.logo .k{position:relative;display:inline-block}
+.logo .k svg{position:absolute;left:50%;top:-.34em;width:.3em;transform:translateX(-50%)}
+.logo .tag{display:block;font-family:Questrial,sans-serif;font-weight:400;letter-spacing:0;font-size:.2em;text-align:right;margin-top:.15em;color:#6B4B3A}
+.hero .logo{font-size:clamp(76px,11vw,140px)}
+.hero p{color:#4A3022;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;color:var(--burg);white-space:nowrap}
+.tray{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 18px rgba(94,21,40,.18))}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.sw{border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.sw .c{height:120px;display:flex;align-items:flex-end;padding:12px 14px;font-family:"League Spartan";font-weight:700;font-size:20px}
+.sw .m{padding:14px;font-size:14px;color:var(--soft);flex:1}
+.sw .m b{color:var(--ink);font-weight:400}
+.sw button{margin-top:10px}
+button{font:inherit;font-size:14px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--burg);background:transparent;color:var(--ink);cursor:pointer}
+button:hover{background:color-mix(in srgb,var(--burg) 12%,transparent)}
+button:focus-visible{outline:3px solid var(--burg);outline-offset:2px}
+.ratio{display:flex;height:56px;border-radius:14px;overflow:hidden;margin:8px 0 6px}
+.ratio div{display:flex;align-items:center;padding-left:12px;font-size:14px;white-space:nowrap;overflow:hidden}
+.mini{font-size:14px;color:var(--soft)}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.lg{border-radius:18px;height:200px;display:grid;place-items:center;position:relative}
+.lg .logo{font-size:64px}
+.lg small{position:absolute;left:14px;bottom:10px;font-size:13px}
+.circle{width:170px;height:170px;border-radius:50%;background:var(--pink);display:grid;place-items:center}
+.circle .logo{font-size:44px}
+.type-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.type-row:first-of-type{border-top:0}
+.spec{font-size:14px;color:var(--soft)}
+.spec b{color:var(--ink);font-weight:400}
+.d1{font-family:"League Spartan";font-weight:800;font-size:clamp(40px,6vw,72px);line-height:1;color:var(--burg);text-transform:uppercase;letter-spacing:-.01em}
+.d2{font-family:"Playfair Display";font-style:italic;font-weight:700;font-size:clamp(34px,5vw,56px);line-height:1.05}
+.d3{font-family:Questrial;font-size:22px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:400;color:var(--soft)}
+td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.post{aspect-ratio:4/5;background:var(--blush);border-radius:14px;position:relative;overflow:hidden;color:var(--wine);max-width:420px;width:100%;margin:0 auto}
+.post .t{position:absolute;left:7%;right:7%;top:6%;font-family:"League Spartan";font-weight:800;font-size:clamp(30px,8vw,52px);line-height:.92;text-transform:uppercase}
+.post .s{position:absolute;left:7%;top:30%;font-size:13px;color:var(--cocoa)}
+.post svg.tr{position:absolute;left:12%;right:12%;width:76%;bottom:15%}
+.badge{position:absolute;right:6%;top:28%;width:23%;aspect-ratio:1;border-radius:50%;background:var(--burg);color:#fff;display:grid;place-items:center;text-align:center;font-family:"League Spartan";font-weight:800;font-size:clamp(14px,3.6vw,20px);line-height:1;transform:rotate(-8deg)}
+.badge small{display:block;font-family:"Playfair Display";font-style:italic;font-weight:500;font-size:.62em}
+.strip{position:absolute;left:0;right:0;bottom:0;height:11%;background:var(--wine);color:#fff;display:flex;justify-content:space-around;align-items:center;font-size:12px;gap:6px;padding:0 8px;white-space:nowrap}
+.anat{counter-reset:a;list-style:none;padding:0;margin:0}
+.anat li{counter-increment:a;padding:10px 0 10px 44px;position:relative;border-bottom:1px solid var(--line)}
+.anat li::before{content:counter(a);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--burg);color:#fff;display:grid;place-items:center;font-size:14px}
+.do,.dont{padding-left:0;list-style:none;margin:0}
+.do li,.dont li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--line)}
+.do li::before{content:"✓";position:absolute;left:4px;color:#5E7A1F;font-weight:700}
+.dont li::before{content:"✕";position:absolute;left:4px;color:var(--burg);font-weight:700}
+.quote{font-family:"Playfair Display";font-style:italic;font-size:22px;line-height:1.3;color:var(--burg);margin:0 0 6px}
+.ging{height:90px;border-radius:14px;background-color:#FCE4EC;background-image:linear-gradient(90deg,rgba(240,150,180,.5) 50%,transparent 50%),linear-gradient(rgba(240,150,180,.5) 50%,transparent 50%);background-size:28px 28px}
+.check{height:90px;border-radius:14px;background:repeating-conic-gradient(var(--burg) 0 25%,#fff 0 50%) 0 0/28px 28px}
+.fix{background:color-mix(in srgb,var(--burg) 9%,var(--card));border-color:color-mix(in srgb,var(--burg) 30%,var(--line))}
+.alt{background:color-mix(in srgb,var(--pink) 35%,var(--bg))}
+:root[data-theme=dark] .alt{background:#33101b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .alt{background:#33101b}}
+footer{background:var(--wine);color:#FBE6EF;font-size:14px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.type-row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right}.stack td::before{content:attr(data-l);color:var(--soft);text-align:left}}
+@media(prefers-reduced-motion:no-preference){.tray .drip{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-3px)}}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+ <div class="wrap">
+  <div>
+   <div class="logo" aria-label="sukara. Irresistible mini pancakes."><span>su</span><span class="k">k<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1Q1 7 4 7Q6 7 6 3Q6 7 8 7Q11 7 11 1" fill="none" stroke="#5C3926" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>ara.</span><span class="tag">Irresistible mini pancakes.</span></div>
+   <p style="margin-top:28px">The brand sheet for every Sukara post, story, flyer and sticker. Sukara is pink, sweet and a little cheeky: kraft trays of mini pancakes in rows of colour, sent out by delivery from Jbeil.</p>
+   <div class="chips"><span class="chip">@sukkara.leb</span><span class="chip">Delivery only</span><span class="chip">Jbeil</span><span class="chip">WhatsApp 81 902 962</span></div>
+  </div>
+  <svg class="tray" id="tray" viewBox="0 0 560 420" role="img" aria-label="Top-down kraft tray of the 24-piece Signature Mix: fruit, white chocolate, Lotus, Nutella with Oreo, Nutella drizzle and pistachio rows"></svg>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Logo</h2>
+  <p class="lead">A rounded, heavy lowercase wordmark with a full stop, and a small Arabic shadda (ّ) over the k. The shadda doubles the letter, so the logo reads "sukkara", sugar, while staying short. Keep it: it's the cleverest detail you have.</p>
+  <div class="logos">
+   <div class="lg" style="background:var(--pink)"><div class="circle"><div class="logo"><span>su</span><span class="k">k<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1Q1 7 4 7Q6 7 6 3Q6 7 8 7Q11 7 11 1" fill="none" stroke="#5C3926" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>ara.</span></div></div><small style="color:#5C3926">Primary: cocoa on Sukara pink, in the circle</small></div>
+   <div class="lg" style="background:#7D253C"><div class="logo" style="color:#FFD3F6"><span>su</span><span class="k">k<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1Q1 7 4 7Q6 7 6 3Q6 7 8 7Q11 7 11 1" fill="none" stroke="#FFD3F6" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>ara.</span></div><small style="color:#FFD3F6">Reverse: pink on burgundy</small></div>
+   <div class="lg" style="background:#FFFFFF;border:1px solid var(--line)"><div class="logo" style="color:#7D253C"><span>Su</span><span class="k">k<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1Q1 7 4 7Q6 7 6 3Q6 7 8 7Q11 7 11 1" fill="none" stroke="#7D253C" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>ara.</span></div><small style="color:#7D253C">On white or photos: burgundy</small></div>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+   <div class="card"><h3>Use it like this</h3><ul class="do">
+    <li>Clear space all round equal to the height of the "k".</li>
+    <li>Smallest size: 120px wide on screen, 25mm on stickers.</li>
+    <li>Only three colourways: cocoa, burgundy or pink.</li>
+    <li>Top-left or top-centre on posts, as you already do.</li></ul></div>
+   <div class="card"><h3>Never</h3><ul class="dont">
+    <li>Drop the shadda or the full stop.</li>
+    <li>Stretch, outline, shadow or recolour it (no gold, no green).</li>
+    <li>Write it in capitals ("SUKARA") as a logo.</li>
+    <li>Place it on busy photos without a pink circle behind it.</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>Colour</h2>
+  <p class="lead">Taken from your logo, feed and trays. Pink is the ground, cocoa and burgundy do the talking, and the flavours supply the rest. Tap a swatch to copy its code.</p>
+  <div class="grid g4" id="sw"></div>
+  <h3 style="margin-top:32px">How much of each</h3>
+  <div class="ratio" aria-label="Colour proportions">
+   <div style="flex:60;background:#F5CBE0;color:#5E1528">Pinks 60%</div>
+   <div style="flex:20;background:#7D253C;color:#fff">Burgundy 20%</div>
+   <div style="flex:12;background:#5C3926;color:#fff">Cocoa 12%</div>
+   <div style="flex:8;background:#A9BD5A;color:#2F3A0A">8%</div>
+  </div>
+  <p class="mini">Pistachio, kraft and the fruit colours come from the food and packaging. Let the photos bring them; don't paint backgrounds green or yellow.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Typography</h2>
+  <p class="lead">Your feed currently uses six or more typefaces. Cut to these three and every post will look like the same brand.</p>
+  <div class="type-row"><div class="d1">Signature Mix</div><div class="spec"><b>Headlines: League Spartan ExtraBold, all caps</b><br>For deal names and product names. Burgundy or cocoa. Tight spacing, 2 lines max. In Canva, Glacial Indifference Bold (the face your logo appears to use) or League Spartan both work.</div></div>
+  <div class="type-row"><div class="d2">only 750,000 L.L</div><div class="spec"><b>Prices and sweet accents: Playfair Display Italic</b><br>For prices, piece counts ("24 Pieces") and the odd soft word. This keeps the serif italic you already love in "24 Pieces" and "8 Pcs".</div></div>
+  <div class="type-row"><div class="d3">Nutella, Lotus, Pistachio, Kinder and white chocolate. Delivery only, Jbeil.</div><div class="spec"><b>Details: Questrial or Glacial Indifference Regular</b><br>Flavour lists, contact strip, captions on graphics. Sentence case. Matches the logo's "Irresistible mini pancakes."</div></div>
+  <div class="scroll" style="margin-top:20px"><table class="stack">
+   <thead><tr><th>Element</th><th>Font</th><th>Post size (1080×1350)</th><th>Story size (1080×1920)</th></tr></thead>
+   <tbody id="scale"></tbody>
+  </table></div>
+  <p class="mini" style="margin-top:10px">Retire: the heavy slab used on "The Perfect Duo", the extra brush scripts, and the condensed font on "Sunday Deal". Keep Arabic-friendly choices in mind if you post in Arabic: Tajawal pairs well with League Spartan.</p>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>Post template</h2>
+  <p class="lead">Your best-performing look is the clean pink product post. This is its anatomy, so every promo can be built the same way.</p>
+  <div class="grid g2" style="align-items:center">
+   <div class="post" aria-label="Example promo post">
+    <div class="t">Signature<br>Mix</div>
+    <div class="s">24 pcs · 5 spreads · fruit toppings</div>
+    <div class="badge"><div><small>only</small>750,000<br>L.L</div></div>
+    <svg class="tr" id="tray2" viewBox="0 0 560 420" aria-hidden="true"></svg>
+    <div class="strip"><span>WhatsApp 81 902 962</span><span>Delivery only</span><span>Jbeil</span></div>
+   </div>
+   <ol class="anat">
+    <li><b>Blush background</b> #F5CBE0, flat, edge to edge. Gingham for seasonal or retro posts only.</li>
+    <li><b>Headline</b> top-left, League Spartan, burgundy, 2 lines max.</li>
+    <li><b>Sub-line</b> with pieces and spreads in Questrial, cocoa.</li>
+    <li><b>Price badge</b>: burgundy circle, white text, tilted −8°. Always the same shape.</li>
+    <li><b>Product</b>: one top-down tray cut-out, filling half the post, with a soft shadow.</li>
+    <li><b>Contact strip</b>: wine band across the bottom: WhatsApp, delivery only, Jbeil. Same order every time.</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Graphic elements</h2>
+  <p class="lead">A small kit you can reuse instead of inventing new decoration each post.</p>
+  <div class="grid g4">
+   <div class="card"><div class="ging"></div><h3 style="margin-top:12px">Pink gingham</h3><p class="mini">Background for menus and price lists.</p></div>
+   <div class="card"><div class="check"></div><h3 style="margin-top:12px">Burgundy check strip</h3><p class="mini">A thin border at the bottom of a post, like the Perfect Duo.</p></div>
+   <div class="card"><div style="height:90px;display:grid;place-items:center"><div class="badge" style="position:static;width:86px;transform:rotate(-8deg)"><div><small>only</small>10$</div></div></div><h3 style="margin-top:12px">Price badge</h3><p class="mini">One shape for all prices: circle or scalloped sticker.</p></div>
+   <div class="card"><div style="height:90px;border-radius:14px;background:#C08A55;display:grid;place-items:center;color:#fff;font-family:'Playfair Display';font-style:italic;font-size:26px">kraft tray</div><h3 style="margin-top:12px">The tray</h3><p class="mini">The kraft tray is your packaging icon. Show it in almost every product post.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>Photography and video</h2>
+  <div class="grid g3">
+   <div class="card"><h3>Product shots</h3><p>Top-down on flat pink, tray straight or slightly angled, rows of flavour clearly separated. Bright, soft daylight, no harsh flash.</p></div>
+   <div class="card"><h3>Close-ups</h3><p>Macro on drips, Oreo crumbs, pistachio kunafa threads and cut fruit. Gloved hands are fine; they say fresh and clean.</p></div>
+   <div class="card"><h3>People</h3><p>Real customers, kids and creators unboxing outdoors or at home. Natural light, faces close to the tray, genuine reactions.</p></div>
+  </div>
+  <p class="mini" style="margin-top:14px">Reel covers: add one line of white Questrial text with a small burgundy shadow, as on "Unpack your Sukara order with me". Keep it to five words.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Voice</h2>
+  <p class="lead">Playful, short and a little flirty, like texting a friend about dessert. English with a Lebanese wink.</p>
+  <div class="grid g2">
+   <div class="card"><p class="quote">"Kinda chic that we serve 6 flavours."</p><p class="quote">"it's time."</p><p class="mini">Lines already on your feed that sound exactly right.</p></div>
+   <div class="card"><ul class="do"><li>Lowercase and casual in captions and reel text.</li><li>Prices always written the same way: <b>750,000 L.L</b> (or <b>$10</b>).</li><li>Name the flavours; they sell the box.</li></ul><ul class="dont" style="margin-top:6px"><li>Long paragraphs on graphics.</li><li>More than one exclamation mark.</li><li>Mixing "Sukara", "Sukkara" and "SUKARA" in one post.</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>Fix before the next post</h2>
+  <p class="lead">Things I spotted on the feed that quietly hurt the brand.</p>
+  <div class="grid g2">
+   <div class="card fix"><h3>Typos on live posts</h3><p>"NUETLLA" (The Perfect Duo) and "DIFFERENNT" (Signature Mix). Worth re-exporting.</p></div>
+   <div class="card fix"><h3>Two spellings of the name</h3><p>The handle is <b>sukkara.leb</b> but the logo says <b>sukara</b>. The shadda explains it, but customers searching may not find you. Consider adding "Sukara" to your profile name field.</p></div>
+   <div class="card fix"><h3>Price formats vary</h3><p>750.000L.L, 750,000 L.L, 750.000l.l and 300.000Ll all appear. Pick one: <b>750,000 L.L</b>.</p></div>
+   <div class="card fix"><h3>Conflicting box prices</h3><p>The 12-piece box shows 400,000 L.L on one post and 500,000 L.L (3 spreads + toppings) on another. Name the two boxes differently so customers don't ask in DMs.</p></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap">Built from the @sukkara.leb Instagram grid and profile logo, December 2026. Colours were sampled from screenshots, so check the pink against your original logo file before printing. The menu website could not be opened while preparing this sheet.</div></footer>
+
+<script>
+{
+const S=[
+ ["Sukara pink","#FFD3F6","Logo circle, stickers, highlights","#5C3926"],
+ ["Blush","#F5CBE0","Post backgrounds, story grounds","#5E1528"],
+ ["Cocoa","#5C3926","Logo wordmark, body text","#FFF8F4"],
+ ["Burgundy","#7D253C","Headlines, price badges, buttons","#FFFFFF"],
+ ["Deep wine","#5E1528","Contact strip, dark backgrounds","#FFD3F6"],
+ ["Pistachio","#A9BD5A","Small accents, the pistachio product","#2F3A0A"],
+ ["Kraft","#C08A55","Packaging, Lotus, warm details","#FFFFFF"],
+ ["Cream","#FFF8F4","Text on dark, white-chocolate","#5C3926"]];
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join(", ");
+const sw=document.getElementById("sw");
+sw.innerHTML=S.map(([n,h,u,t],i)=>`<div class="sw"><div class="c" style="background:${h};color:${t}">${n}</div><div class="m"><b>${h}</b> · RGB ${rgb(h)}<br>${u}<br><button data-h="${h}" id="cp${i}">Copy ${h}</button></div></div>`).join("");
+sw.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const h=b.dataset.h;
+ const done=ok=>{b.textContent=ok?"Copied":h;setTimeout(()=>b.textContent="Copy "+h,1400)};
+ try{navigator.clipboard.writeText(h).then(()=>done(1),()=>done(0))}catch(x){done(0)}});
+
+const T=[["Deal / product name","League Spartan 800","110–140 px","140–170 px"],
+ ["Price in badge","Playfair Display Italic 700","60–72 px","72–90 px"],
+ ["Piece count, sub-line","Questrial","34–40 px","40–48 px"],
+ ["Contact strip","Questrial","26–30 px","30–34 px"]];
+document.getElementById("scale").innerHTML=T.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${["Element","Font","Post","Story"][i]}" ${i>1?'class="n"':""}>${c}</td>`).join("")}</tr>`).join("");
+
+const rows=[
+ {n:"fruit"},
+ {b:"#F4EEE6",d:"#D9CFC2",t:"wc"},
+ {b:"#C8823C",d:"#9A5A22",t:"lotus"},
+ {b:"#4A2A1A",d:"#2E170D",t:"oreo"},
+ {b:"#5A3320",d:"#3A1E10",t:"swirl"},
+ {b:"#A9BD5A",d:"#7F9236",t:"pist"}];
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+function tray(id){
+ const s=document.getElementById(id);if(!s)return;seed=7;
+ let o=`<rect x="34" y="34" width="500" height="372" rx="38" fill="#5E1528" opacity=".18"/>
+ <rect x="20" y="16" width="520" height="380" rx="40" fill="#C08A55"/>
+ <rect x="20" y="16" width="520" height="380" rx="40" fill="none" stroke="#D9A574" stroke-width="3"/>
+ <rect x="44" y="40" width="472" height="332" rx="26" fill="#A8723F"/>`;
+ const cx=[104,188,272,356,440],y0=76,r=36;
+ rows.forEach((w,j)=>{const y=y0+j*53;
+  if(w.n){[["#F7E79B","#E2C55C"],["#F3E3A0","#D8BE5E"],["#F7B733","#E08F12"],["#9CC14A","#6E9A26"],["#F7E79B","#E2C55C"]].forEach((c,i)=>{
+    o+=`<ellipse cx="${cx[i]}" cy="${y+3}" rx="${r}" ry="${r*.55}" fill="${c[1]}"/><ellipse cx="${cx[i]}" cy="${y}" rx="${r}" ry="${r*.52}" fill="${c[0]}"/>`;
+    if(i==3)o+=`<g fill="#3A2A10">${[0,1,2,3].map(k=>`<circle cx="${cx[i]-12+k*8}" cy="${y+(k%2?3:-3)}" r="1.6"/>`).join("")}</g>`;});return;}
+  cx.forEach(x=>{
+   o+=`<ellipse cx="${x}" cy="${y+5}" rx="${r}" ry="${r*.62}" fill="${w.d}"/><ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.6}" fill="${w.b}"/><ellipse cx="${x-10}" cy="${y-8}" rx="${r*.45}" ry="${r*.15}" fill="#fff" opacity=".28"/>`;
+   if(w.t=="oreo")for(let k=0;k<7;k++)o+=`<rect x="${x-22+rnd()*40}" y="${y-12+rnd()*20}" width="${4+rnd()*5}" height="${3+rnd()*4}" rx="1" fill="#1C0E08"/>`;
+   if(w.t=="swirl")o+=`<path d="M${x-26} ${y-6}q13 -10 26 0t26 0M${x-26} ${y+6}q13 -10 26 0t26 0" stroke="#F4EEE6" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+   if(w.t=="pist")for(let k=0;k<9;k++){const a=rnd()*6.28;o+=`<path d="M${x-8+rnd()*16} ${y-6+rnd()*10}l${Math.cos(a)*12} ${Math.sin(a)*5}" stroke="#D9A04A" stroke-width="2" stroke-linecap="round"/>`;}
+   if(w.t=="lotus")o+=`<circle cx="${x+8}" cy="${y-4}" r="5" fill="#E0A964"/><circle cx="${x-10}" cy="${y+4}" r="4" fill="#E0A964"/>`;
+   if(w.t=="wc")o+=`<path class="drip" d="M${x-18} ${y-4}q18 8 36 0" stroke="#5A3320" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+  });});
+ s.innerHTML=o;}
+tray("tray");tray("tray2");
+}
+</script>
+</body>
+</html>
